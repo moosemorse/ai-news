@@ -1,5 +1,7 @@
 # Terminal AI news app
 
+<img width="692" height="723" alt="image" src="https://github.com/user-attachments/assets/a2034af5-f2ee-4ff0-971e-255ca010651a" />
+
 ## Description
 Get daily headlines and summaries for today's news. 
 I didn't want to spend money on API reqs and I already have a claude pro subscription so wired this up using Claude Code. 
